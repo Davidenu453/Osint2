@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "kOafwfW9atM=",
+  "success": true,
+  "projectFilePath": "D:\\visual studio\\OSINTTool\\OSINTTool.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Cajic\\.nuget\\packages\\htmlagilitypack\\1.12.4\\htmlagilitypack.1.12.4.nupkg.sha512"
+  ],
+  "logs": []
+}
